@@ -12432,7 +12432,7 @@
         },
         "term": {
           "nowAfter": "1672498800000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -13116,7 +13116,7 @@
         },
         "term": {
           "nowAfter": "1672498800000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -148753,6 +148753,10 @@
         "managerLevel": {
           "levelGte": 20,
           "levelLte": 0
+        },
+        "term": {
+          "nowBefore": "1796093999000",
+          "nowAfter": "0"
         }
       }
     ]
@@ -150001,6 +150005,10 @@
         "managerLevel": {
           "levelGte": 30,
           "levelLte": 0
+        },
+        "term": {
+          "nowBefore": "1796093999000",
+          "nowAfter": "0"
         }
       }
     ]
@@ -236808,6 +236816,17 @@
     ]
   },
   {
+    "id": "cd-shop_dress-shop-21-1224-close",
+    "settings": [
+      {
+        "term": {
+          "nowAfter": "1640314800000",
+          "nowBefore": "1796093999000"
+        }
+      }
+    ]
+  },
+  {
     "id": "cd-shop_dress-shop-22-0103-0120",
     "settings": [
       {
@@ -238186,7 +238205,7 @@
           "conditionId": "cd-manager_level_gte-50"
         },
         "term": {
-          "nowBefore": "1648738799000",
+          "nowBefore": "1796093999000",
           "nowAfter": "0"
         }
       }
@@ -238212,7 +238231,7 @@
       {
         "term": {
           "nowAfter": "1648738800000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -238240,7 +238259,7 @@
         },
         "term": {
           "nowAfter": "1648738800000",
-          "nowBefore": "1672498799000"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -238365,7 +238384,7 @@
         },
         "term": {
           "nowAfter": "1688137200000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -272066,6 +272085,10 @@
         },
         "notSatisfyCondition": {
           "conditionId": "cd-time-beginner-72h-gacha-dream-22-0328-check"
+        },
+        "term": {
+          "nowBefore": "1796093999000",
+          "nowAfter": "0"
         }
       }
     ]
@@ -272152,6 +272175,10 @@
         },
         "notSatisfyCondition": {
           "conditionId": "cd-time-beginner-72h-gacha-paid-21-0928-r5-check"
+        },
+        "term": {
+          "nowBefore": "1796093999000",
+          "nowAfter": "0"
         }
       }
     ]
@@ -272446,7 +272473,7 @@
           "conditionId": "cd-time-beginner-72h-gacha-dream-23-0329-check"
         },
         "term": {
-          "nowBefore": "1796050799000",
+          "nowBefore": "1796093999000",
           "nowAfter": "0"
         }
       }
@@ -272467,7 +272494,7 @@
         },
         "term": {
           "nowAfter": "1735354800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1796093999000"
         },
         "gameStartTerm": {
           "gameStartDatetimeAfter": "1735354800000",
@@ -272501,7 +272528,7 @@
         },
         "term": {
           "nowAfter": "1680058800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -272511,7 +272538,7 @@
     "settings": [
       {
         "term": {
-          "nowBefore": "1796050799000",
+          "nowBefore": "1796093999000",
           "nowAfter": "0"
         }
       }
@@ -273088,7 +273115,7 @@
         },
         "term": {
           "nowAfter": "1784343600000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -273148,7 +273175,11 @@
         },
         "term": {
           "nowAfter": "1632798000000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
+        },
+        "gameStartTerm": {
+          "gameStartDatetimeBefore": "1796093999000",
+          "gameStartDatetimeAfter": "0"
         }
       }
     ]
@@ -283220,11 +283251,11 @@
         },
         "term": {
           "nowAfter": "1680058800000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
         },
         "gameStartTerm": {
           "gameStartDatetimeAfter": "1680058800000",
-          "gameStartDatetimeBefore": "0"
+          "gameStartDatetimeBefore": "1796093999000"
         }
       }
     ]
@@ -283260,11 +283291,11 @@
         },
         "term": {
           "nowAfter": "1735354800000",
-          "nowBefore": "0"
+          "nowBefore": "1796093999000"
         },
         "gameStartTerm": {
           "gameStartDatetimeAfter": "1735354800000",
-          "gameStartDatetimeBefore": "0"
+          "gameStartDatetimeBefore": "1796093999000"
         }
       }
     ]
@@ -283320,7 +283351,21 @@
         },
         "term": {
           "nowAfter": "1766502000000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "0"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cd-time-gacha-beginner-fs-set-bloom-25-1224-banner-end",
+    "settings": [
+      {
+        "startHours": {
+          "hoursLte": 72
+        },
+        "term": {
+          "nowAfter": "1766502000000",
+          "nowBefore": "1796093999000"
         }
       }
     ]
@@ -285967,7 +286012,7 @@
       {
         "term": {
           "nowAfter": "1793350800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1803869999000"
         }
       }
     ]
@@ -287891,7 +287936,7 @@
         },
         "term": {
           "nowAfter": "1784343600000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1796093999000"
         },
         "gameStartTerm": {
           "gameStartDatetimeAfter": "1784084400000",
@@ -287906,7 +287951,7 @@
       {
         "term": {
           "nowAfter": "1784343600000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1796093999000"
         },
         "drawGacha": {
           "gachaButtonIds": [
@@ -290800,7 +290845,7 @@
       {
         "term": {
           "nowAfter": "1793350800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1803869999000"
         }
       }
     ]
@@ -306650,7 +306695,7 @@
       {
         "term": {
           "nowAfter": "1793350800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1803869999000"
         }
       }
     ]
@@ -306661,7 +306706,7 @@
       {
         "term": {
           "nowAfter": "1793350800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1803869999000"
         }
       }
     ]
@@ -306672,7 +306717,7 @@
       {
         "term": {
           "nowAfter": "1793350800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1803869999000"
         }
       }
     ]
@@ -312966,7 +313011,7 @@
       {
         "term": {
           "nowAfter": "1793350800000",
-          "nowBefore": "1796050799000"
+          "nowBefore": "1803869999000"
         }
       }
     ]
