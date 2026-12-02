@@ -148753,10 +148753,6 @@
         "managerLevel": {
           "levelGte": 20,
           "levelLte": 0
-        },
-        "term": {
-          "nowBefore": "1796093999000",
-          "nowAfter": "0"
         }
       }
     ]
@@ -148918,6 +148914,21 @@
         "term": {
           "nowAfter": "1719759600000",
           "nowBefore": "0"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cd-manager_level_gte-20-close",
+    "settings": [
+      {
+        "managerLevel": {
+          "levelGte": 20,
+          "levelLte": 0
+        },
+        "term": {
+          "nowBefore": "1796093999000",
+          "nowAfter": "0"
         }
       }
     ]
@@ -150005,10 +150016,6 @@
         "managerLevel": {
           "levelGte": 30,
           "levelLte": 0
-        },
-        "term": {
-          "nowBefore": "1796093999000",
-          "nowAfter": "0"
         }
       }
     ]
@@ -150044,7 +150051,7 @@
           "levelLte": 0
         },
         "term": {
-          "nowBefore": "1793329199000",
+          "nowBefore": "1796093999000",
           "nowAfter": "0"
         }
       }
